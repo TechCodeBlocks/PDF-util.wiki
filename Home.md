@@ -1,11 +1,18 @@
 # Welcome to the PDF-util wiki!
+PDF-util is designed for compiling final EPQ projects. If your work is split across many different files and file types, this application should make it much easier to produce the final PDF file required for submission. If you only have 1 file for all your work or are comfortable merging everything into Word and converting that document, then this application is surplus to your requirements. However, for projects distributed across lots of files, this will make the task a lot easier.
+I have tried to make the application as easy to use as possible. As I designed and developed this in just over a day, it is not the most user-friendly, especially in the absence of any documentation. This guide explains how to set up for using PDF-util and will also walk you through using it as you will need to use the Command Line/Terminal. That said, only basic usage is required and everything will be explained and demonstrated herein.
 ## Prerequisites: 
 > ### Installation of Java
 > > Java 17 or above is required to run the program. Java is distributed weirdly and most consumer downloads seem to take you to Java 8. For this application, we will install JDK 17. Technically this is for developers however, the installer provides a recent enough JRE (Java Runtime) for this application and sets up everything you need. Installation is similar on both Windows and macOS and tutorials exist online so I shall link to these to make this documentation shorter.
-* Windows: https://java.tutorials24x7.com/blog/how-to-install-java-17-on-windows
-* macOS: https://java.tutorials24x7.com/blog/how-to-install-java-17-on-mac
-In both of these tutorials, you should only need to go as far as checking your java version in Command Prompt/Terminal after installation. After this, there are some troubleshooting steps that will hopefully not be needed. The final section "Getting started with Java - Hello World' is surplus to requirements to use PDF-util.
-
+>>* Windows: https://java.tutorials24x7.com/blog/how-to-install-java-17-on-windows
+>>* macOS: https://java.tutorials24x7.com/blog/how-to-install-java-17-on-mac
+>>In both of these tutorials, you should only go as far as checking your java version in Command Prompt/Terminal after installation. After this, there are some troubleshooting steps that will hopefully not be needed. The final section "Getting started with Java - Hello World' is surplus to requirements to use PDF-util.
+> ### Setting up ConvertAPI
+>> PDF-util leans heavily on ConvertAPI for its conversions. Everything that is not an image is converted using the ConvertAPI service, allowing the application to work with all Office 365 and iWork (Pages, etc) documents. ConvertAPI provides a limited amount of free processing time, this is enough to convert a large number of files, however not enough that I can create one account and provide it to everyone. You can sign up for a free account at https://www.convertapi.com/a/signup and this should be enough for your project. As the application is further tested, I may add a provision for using multiple accounts at once to provide more processing capacity for very large projects. The API doesn't require verification of accounts or need you to add any payment information, so creating multiple accounts if required is technically possible. To use PDF-util you will need the API secret provided by ConvertAPI as this enables the use of the API's file conversion service.
+> ### Formatting of documents
+>> [Order in which folders and documents are explored must be tested and explained].
+>> Thinking of adding image titles to page headers (in this case will be explained - image files will need to be given useful and descriptive names
+>> Document styles (Headings, etc) from word processors are transferred to the PDF that is created and make the formatting of your final document very clear. If you haven't already used these styles in your project, I would recommend it. To make the formatting of the final PDF clearer, I would also recommend setting the title of each individual document to use either Heading 1 or Heading 2, and making the first file in a section folder a document containing the title of the section in the Heading 1 style. This will ensure that the final PDF document is indexed in a sensible way. (Numbering section folders or equivalent (section documents?) will ensure that they are processed in the correct order while not having an impact on the actual content of the final PDF)
 Operating system specific instructions:
 * Windows
 * MacOS
