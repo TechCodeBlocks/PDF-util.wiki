@@ -11,10 +11,15 @@ I have tried to make the application as easy to use as possible. As I designed a
 >> PDF-util leans heavily on ConvertAPI for its conversions. Everything that is not an image is converted using the ConvertAPI service, allowing the application to work with all Office 365 and iWork (Pages, etc) documents. ConvertAPI provides a limited amount of free processing time, this is enough to convert a large number of files, however not enough that I can create one account and provide it to everyone. You can sign up for a free account at https://www.convertapi.com/a/signup and this should be enough for your project. As the application is further tested, I may add a provision for using multiple accounts at once to provide more processing capacity for very large projects. The API doesn't require verification of accounts or need you to add any payment information, so creating multiple accounts if required is technically possible. To use PDF-util you will need the API secret provided by ConvertAPI as this enables the use of the API's file conversion service.
 > ### Formatting of documents
 >> Within a folder, the program scans files and folders in alphabetical order. When it finds a folder, this folder will be fully explored before returning to where it was found and moving down the alphabet.
-For example the following arrangement of files
-![](https://ibb.co/LY9Ysyd) is processed in this order by the program ![](https://ibb.co/CmJzfhq)
->> Thinking of adding image titles to page headers (in this case will be explained - image files will need to be given useful and descriptive names
+>>For example the following arrangement of files
+![](https://i.ibb.co/RYQYJKT/Screen-Shot-2022-03-01-at-19-18-29.png) 
+is processed in the following order by the program
+![](https://i.ibb.co/XjybqS9/Screen-Shot-2022-02-16-at-14-46-50.png)
+>>From this, you can hopefully see how your folders would be processed by the program. To guarantee a particular (not just alphabetic) order of files in the final PDF, number folders and files accordingly.
+
+>> Thinking of adding image titles to page headers (in this case will be explained - image files will need to be given useful and descriptive names.
+
 >> Document styles (Headings, etc) from word processors are transferred to the PDF that is created and make the formatting of your final document very clear. If you haven't already used these styles in your project, I would recommend it. To make the formatting of the final PDF clearer, I would also recommend setting the title of each individual document to use either Heading 1 or Heading 2, and making the first file in a section folder a document containing the title of the section in the Heading 1 style. This will ensure that the final PDF document is indexed in a sensible way. (Numbering section folders or equivalent (section documents?) will ensure that they are processed in the correct order while not having an impact on the actual content of the final PDF)
-Operating system specific instructions:
+Operating system-specific instructions:
 * Windows
 * MacOS
