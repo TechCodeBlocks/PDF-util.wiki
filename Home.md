@@ -12,9 +12,13 @@ I have tried to make the application as easy to use as possible. As I designed a
 > ### Formatting of documents
 >> Within a folder, the program scans files and folders in alphabetical order. When it finds a folder, this folder will be fully explored before returning to where it was found and moving down the alphabet.
 >>For example the following arrangement of files
+
 ![](https://i.ibb.co/RYQYJKT/Screen-Shot-2022-03-01-at-19-18-29.png) 
+
 is processed in the following order by the program
+
 ![](https://i.ibb.co/XjybqS9/Screen-Shot-2022-02-16-at-14-46-50.png)
+
 >>From this, you can hopefully see how your folders would be processed by the program. To guarantee a particular (not just alphabetic) order of files in the final PDF, number folders and files accordingly.
 
 >> Thinking of adding image titles to page headers (in this case will be explained - image files will need to be given useful and descriptive names.
