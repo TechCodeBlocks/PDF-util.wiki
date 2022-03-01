@@ -21,9 +21,17 @@ I have tried to make the application as easy to use as possible. As I designed a
 
 >>From this, you can hopefully see how your folders would be processed by the program. To guarantee a particular (not just alphabetic) order of files in the final PDF, number folders and files accordingly.
 
->> Thinking of adding image titles to page headers (in this case will be explained - image files will need to be given useful and descriptive names.
+>> To ensure useful and clear formatting in the final PDF, it may be worth adding a word document at the start of each folder containing a 'Heading 1' stating the section title. This would be especially useful in folders with many images (evidencing something).
 
->> Document styles (Headings, etc) from word processors are transferred to the PDF that is created and make the formatting of your final document very clear. If you haven't already used these styles in your project, I would recommend it. To make the formatting of the final PDF clearer, I would also recommend setting the title of each individual document to use either Heading 1 or Heading 2, and making the first file in a section folder a document containing the title of the section in the Heading 1 style. This will ensure that the final PDF document is indexed in a sensible way. (Numbering section folders or equivalent (section documents?) will ensure that they are processed in the correct order while not having an impact on the actual content of the final PDF)
-Operating system-specific instructions:
-* Windows
-* MacOS
+>> Document styles (Headings, etc) from word processors are transferred to the PDF that is created and make the formatting of your final document very clear. If you haven't already used these styles in your project, I would recommend it. 
+
+>> If images need titles that are not in the image itself, use either an index at the start of the section (made in Word/Pages) or add subtitle documents in between each image in the folder so that your final document has a good format.
+
+### Downloading PDF-Util
+From the 'releases' tab on this GitHub repository, download the latest (top most) .jar file.
+
+# Using the program - Operating System-specific Instructions:
+Once you have completed all prerequisite steps, you are ready to run the program. You will use the terminal/command prompt to interact with the program. Unless you have studied Computer Science, you are unlikely to have used this before. Fortunately, it is not too complicated!
+## Windows
+## MacOS
+
