@@ -19,7 +19,7 @@ I have tried to make the application as easy to use as possible. As I designed a
 
 >>![](https://i.ibb.co/XjybqS9/Screen-Shot-2022-02-16-at-14-46-50.png)
 
->>From this, you can hopefully see how your folders would be processed by the program. To guarantee a particular (not just alphabetic) order of files in the final PDF, number folders and files accordingly.
+>>From this, you can hopefully see how your folders would be processed by the program. To guarantee a particular (not just alphabetic) order of files in the final PDF, number folders and files accordingly. The alphabetical order also applies to finding folders. This means that while a folder will be fully explored first, before returning to its parent, the folder may not necessarily be the first thing encountered, unless your files & folders are ordered as such.
 
 >> To ensure useful and clear formatting in the final PDF, it may be worth adding a word document at the start of each folder containing a 'Heading 1' stating the section title. This would be especially useful in folders with many images (evidencing something).
 
