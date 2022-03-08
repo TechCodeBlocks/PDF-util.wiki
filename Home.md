@@ -15,7 +15,7 @@ I have tried to make the application as easy to use as possible. As I designed a
 
 >>![](https://i.ibb.co/RYQYJKT/Screen-Shot-2022-03-01-at-19-18-29.png) 
 
->>is processed in the following order by the program
+>>is processed in the following order by the program (ignoring ".DS-Store" files)
 
 >>![](https://i.ibb.co/XjybqS9/Screen-Shot-2022-02-16-at-14-46-50.png)
 
@@ -28,10 +28,22 @@ I have tried to make the application as easy to use as possible. As I designed a
 >> If images need titles that are not in the image itself, use either an index at the start of the section (made in Word/Pages) or add subtitle documents in between each image in the folder so that your final document has a good format.
 
 ### Downloading PDF-Util
-From the 'releases' tab on this GitHub repository, download the latest (top most) .jar file.
+From the 'releases' tab on this GitHub repository, download the latest (topmost) .jar file.
 
 # Using the program - Operating System-specific Instructions:
 Once you have completed all prerequisite steps, you are ready to run the program. You will use the terminal/command prompt to interact with the program. Unless you have studied Computer Science, you are unlikely to have used this before. Fortunately, it is not too complicated!
+## Instructions for all Operating Systems
+* Set up your folders and files as required (following the ideas set out above).
+* Download the latest PDF-Util.jar file. Save it to your downloads folder.
+* ****BACKUP YOUR EPQ FOLDER, ONLY RUN THIS PROGRAM ON A COPY OF YOUR FILES TO PREVENT ACCIDENTAL DATA LOSS****
 ## Windows
+* Open the 'Command Prompt' application.
+* Open multiple 'File Explorer' windows, one in your downloads folder, one containing the main folder for your EPQ.
+* In 'Command Prompt' type the following `java -jar ` and then 'drag and drop' the PDF-Util.jar file from File Explorer into the Command Prompt window. Press the 'Enter' key on your keyboard.
+* PDF-Util will start, you will be prompted to enter some information:
+> * The folder to convert. Here do the same as for the PDF-Util.jar file, but instead drag and drop your main EPQ folder into the Command Prompt. Press Enter.
+> * Copy and paste (using right-click) the ConvertAPI key you created earlier into Command Prompt when prompted by the program. Press Enter.
+> * Finally, enter the desired name of your final PDF document when prompted, and press enter.
+> * The program will provide some progress updates, and will notify you of its completion.
 ## MacOS
 
